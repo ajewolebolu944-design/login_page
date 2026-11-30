@@ -1,0 +1,62 @@
+   h1{
+    color:red;
+    text-align: center;
+    font-family:initial;
+   }
+   
+   h3{
+     text-align: justify;
+     color: rgb(223, 62, 62);
+
+   }
+
+   h2{
+    text-align: right;
+    font-family:monospace;
+    color: brown;
+   }
+
+   body{
+    background-color: skyblue;
+   }
+
+   label{
+    display: block; 
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(179, 96, 96);
+   }
+
+   input{
+    width: 90%;
+    padding: 12px;
+    border: 1.5px;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    color: red;
+    border-color: red;
+    box-shadow: 0 0 0 1px;
+   }
+
+   button{
+    width: 100;
+    padding: 13px;
+    border: none;
+    margin-top: 20px;
+    background: red;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+   }
+
+
+
+
+
+ 
